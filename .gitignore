@@ -9,3 +9,5 @@ candidates.jsonl.gz
 venv/
 *.egg-info/
 .DS_Store
+config.bat
+node_modules

@@ -17,6 +17,8 @@ from final import combine_scores
 from semantic import build_semantic_index, semantic_scores
 from reasoning import generate_reasoning
 
+import utils.transport
+import utils.session
 _DATA_PATH = os.path.join(os.path.dirname(__file__), 'data', 'sample_candidates.json')
 with open(_DATA_PATH, encoding='utf-8') as f:
     CANDIDATES = json.load(f)
